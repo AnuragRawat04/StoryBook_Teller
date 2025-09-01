@@ -1,0 +1,11 @@
+streamlit
+langchain
+langgraph
+transformers
+diffusers
+torch
+pillow
+reportlab
+python-dotenv
+langchain_groq
+accelerate
